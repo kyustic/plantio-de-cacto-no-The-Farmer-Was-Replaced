@@ -75,7 +75,7 @@ def ordenar_lista(listanova):
 				
 	return listanova
 
-#Função para ordenar cactos do eixo X	
+#Função para ordenar cactos do eixo Y	
 def OrdenarCactosY(lista, lista_antiga, cont):
 	while lista != lista_antiga:
 		lista = []
@@ -97,7 +97,7 @@ def OrdenarCactosY(lista, lista_antiga, cont):
 		if cont > 4:
 			ScannerY(lista)
 
-#Função para ordenar cactos do eixo Y		
+#Função para ordenar cactos do eixo X		
 def OrdenarCactosX(lista, lista_antiga, cont):
 	while lista != lista_antiga:
 		lista = []
